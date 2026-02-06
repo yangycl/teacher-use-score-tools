@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "module": "none",
+    "target": "esnext",
+    "strict": true,
+    "sourceMap": true,
+    "declaration": false,
+    "declarationMap": false,
+    "isolatedModules": false,
+    "skipLibCheck": true
+  }
+}
